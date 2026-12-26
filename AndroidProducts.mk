@@ -6,10 +6,10 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/omni_x665.mk
+    $(LOCAL_DIR)/twrp_x665.mk
 
 COMMON_LUNCH_CHOICES := \
-    omni_x665-user \
-    omni_x665-userdebug \
-    omni_x665-eng
+    twrp_x665-user \
+    twrp_x665-userdebug \
+    twrp_x665-eng
 
